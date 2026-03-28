@@ -2,7 +2,7 @@ use std::sync::{Arc, Mutex};
 use std::thread;
 use std::time::{Duration, SystemTime, UNIX_EPOCH};
 
-fn main() {
+fn spawn_thread_and_sleep() {
     let _counter = Arc::new(Mutex::new(0));
 
     // let handle: thread::JoinHandle<&str> = thread::spawn(|| {
